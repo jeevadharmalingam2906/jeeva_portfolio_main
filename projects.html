@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Jeeva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" class="logo">JEEVA.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="container" style="padding-top: 120px;">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>IoT Based Liquid Flow Monitoring</h3>
+                <p>An IoT-based system using ESP32 microcontroller and YF-S201 water flow sensor to measure real-time
+                    flow rates and detect leaks. Implemented cloud integration with ThingSpeak for remote data
+                    visualization, pulse counting algorithms, and automated alerts to enhance water management
+                    efficiency.</p>
+                <div class="skills-grid" style="margin-top: 20px;">
+                    <span class="skill-tag">ESP32</span>
+                    <span class="skill-tag">IoT</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">ThingSpeak</span>
+                </div>
+            </div>
+
+            <!-- Placeholder for future projects or more details -->
+            <div class="project-card" style="opacity: 0.6; border: 1px dashed var(--text-muted);">
+                <h3>More Projects Coming Soon</h3>
+                <p>Currently working on new web development and software projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
